@@ -1,0 +1,8 @@
+streamlit
+transformers
+langchain
+python-dotenv
+youtube-search
+groq
+streamlit-tags
+openpyxl
